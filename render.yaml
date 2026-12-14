@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: pinjamprodi
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: PINJAMPRODI_DEMO
+        value: "0"
+      - key: PINJAMPRODI_DATA_DIR
+        value: /var/data
+      - key: PINJAMPRODI_SEED_CATALOG
+        value: "1"
+      - key: PINJAMPRODI_ADMIN_EMAIL
+        value: admin@pinjamprodi.app
+      - key: PINJAMPRODI_ADMIN_PASSWORD
+        sync: false
