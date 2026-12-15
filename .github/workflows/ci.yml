@@ -7,11 +7,11 @@ on:
 permissions:
   contents: read
 jobs:
-  backend:
+  api:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: backend
+        working-directory: api
     steps:
       - uses: actions/checkout@v7
         with:
@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: mobile
+        working-directory: frontend
     steps:
       - uses: actions/checkout@v7
         with:
@@ -43,10 +43,10 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           name: pinjamprodi-web
-          path: mobile/build/web
+          path: frontend/build/web
           retention-days: 7
   image:
-    needs: [backend, flutter]
+    needs: [api, flutter]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

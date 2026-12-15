@@ -4,7 +4,7 @@ Aplikasi web Flutter dan API FastAPI disajikan oleh satu layanan. Untuk mencoba 
 
 ## 1. Kode sumber
 
-Repositori: [indralwz/pinjamprodi](https://github.com/indralwz/pinjamprodi). Untuk repositori privat, pastikan dosen memiliki akses. Kode Flutter berada di `mobile`, layanan FastAPI di `backend`, dan skema SQLite di `backend/app/pinjamprodi.sql`.
+Repositori: [indralwz/pinjamprodi](https://github.com/indralwz/pinjamprodi). Untuk repositori privat, pastikan dosen memiliki akses. Kode Flutter berada di `frontend`, layanan FastAPI di `api`, dan skema SQLite di `db/pinjamprodi.sql`.
 
 ## 2. Render Blueprint
 

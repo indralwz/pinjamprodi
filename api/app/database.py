@@ -5,7 +5,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 TIMEZONE = timezone(timedelta(hours=7), name='Asia/Jakarta')
-DATA_DIR = Path(os.getenv('PINJAMPRODI_DATA_DIR', Path(__file__).resolve().parents[1] / 'data'))
+DB_DIR = Path(__file__).resolve().parents[2] / 'db'
+SCHEMA = DB_DIR / 'pinjamprodi.sql'
+DATA_DIR = Path(os.getenv('PINJAMPRODI_DATA_DIR', DB_DIR / 'data'))
 
 
 def now():
@@ -65,7 +67,7 @@ def expire_pickups(db):
 
 
 def initialize():
-    schema = Path(__file__).with_name('pinjamprodi.sql').read_text(encoding='utf-8')
+    schema = SCHEMA.read_text(encoding='utf-8')
     with closing(connect()) as db:
         db.executescript(schema)
         if 'angkatan' not in {row['name'] for row in db.execute('PRAGMA table_info(users)')}:

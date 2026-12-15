@@ -10,8 +10,8 @@ import webbrowser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-WEB = ROOT / 'mobile' / 'build' / 'web'
-API = ROOT / 'backend'
+WEB = ROOT / 'frontend' / 'build' / 'web'
+API = ROOT / 'api'
 ENV = ROOT / '.venv'
 PY = ENV / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')
 URL = 'http://127.0.0.1:8000'
@@ -21,7 +21,7 @@ def main():
     if sys.version_info < (3, 10):
         sys.exit('Gunakan Python 3.10 atau lebih baru. Disarankan Python 3.12.')
     if not (WEB / 'index.html').is_file():
-        sys.exit('Hasil build web belum ada. Jalankan flutter build web di folder mobile sesuai README.')
+        sys.exit('Hasil build web belum ada. Jalankan flutter build web di folder frontend sesuai README.')
     with socket.socket() as probe:
         # A previous connection in TIME_WAIT does not mean a server is still running.
         probe.settimeout(1)
@@ -37,7 +37,7 @@ def main():
         subprocess.run([str(PY), '-m', 'pip', 'install', '-r', str(requirements)], check=True)
         marker.write_bytes(requirements.read_bytes())
     env = dict(os.environ, PINJAMPRODI_STATIC_DIR=str(WEB), PINJAMPRODI_DEMO='1',
-               PINJAMPRODI_DATA_DIR=str(API / 'data'))
+               PINJAMPRODI_DATA_DIR=str(ROOT / 'db' / 'data'))
     server = subprocess.Popen([str(PY), '-m', 'uvicorn', 'app.main:app',
                                '--host', '127.0.0.1', '--port', '8000'], cwd=API, env=env)
     try:

@@ -280,7 +280,7 @@ def test_upgrade_v1_preserves_accounts_history_and_custom_edits(tmp_path, monkey
             nim TEXT NOT NULL UNIQUE, department TEXT NOT NULL, phone TEXT NOT NULL DEFAULT '',
             password_hash TEXT NOT NULL, role TEXT NOT NULL DEFAULT 'student', created_at TEXT NOT NULL)""")
         db.execute("INSERT INTO users VALUES(7,'Nadia','nadia@example.invalid','02405123456','SI','','hash','student','-')")
-        db.executescript(database.Path(database.__file__).with_name('pinjamprodi.sql').read_text())
+        db.executescript(database.SCHEMA.read_text())
         token = create_session(db, 7)
         db.execute("""INSERT INTO items VALUES(11,'Proyektor Epson','PRJ-001','Perangkat','Himpunan Sistem Informasi',
             'Proyektor untuk presentasi, rapat, dan kelas. Termasuk kabel daya, HDMI, remote, dan tas. Periksa kelengkapan saat mengambil barang.',

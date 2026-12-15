@@ -33,11 +33,11 @@ jobs:
               raise SystemExit('Masukkan origin HTTPS tanpa path atau parameter.')
           PYTHON
       - run: flutter pub get
-        working-directory: mobile
+        working-directory: frontend
       - run: flutter build apk --debug --dart-define="API_BASE_URL=$API_BASE_URL" --dart-define=ENABLE_DEMO_LOGIN=false
-        working-directory: mobile
+        working-directory: frontend
       - uses: actions/upload-artifact@v7
         with:
           name: pinjamprodi-apk-debug
-          path: mobile/build/app/outputs/flutter-apk/app-debug.apk
+          path: frontend/build/app/outputs/flutter-apk/app-debug.apk
           retention-days: 7

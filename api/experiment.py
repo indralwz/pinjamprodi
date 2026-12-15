@@ -5,7 +5,7 @@ from datetime import timedelta
 from itertools import combinations_with_replacement, product
 from pathlib import Path
 
-from app.database import today
+from app.database import SCHEMA, today
 from app.main import available
 
 ROOT = Path(__file__).resolve().parent
@@ -27,7 +27,7 @@ def feasible(bookings):
 
 def simulate(db):
     db.row_factory = sqlite3.Row
-    db.executescript((ROOT / 'app' / 'pinjamprodi.sql').read_text(encoding='utf-8'))
+    db.executescript(SCHEMA.read_text(encoding='utf-8'))
     db.execute("""INSERT INTO users(id,name,email,nim,department,password_hash,created_at)
         VALUES (1,'Simulasi','simulasi@example.invalid','00000000002','Uji','-','-')""")
     db.execute("""INSERT INTO items(id,name,code,category,organization,description,location,

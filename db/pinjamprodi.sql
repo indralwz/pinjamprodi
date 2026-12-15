@@ -1,7 +1,7 @@
 -- PinjamProdi v2 : skema SQLite 3 untuk aplikasi peminjaman inventaris.
 -- Basis data baru: sqlite3 pinjamprodi.db < pinjamprodi.sql
 -- API membaca skrip ini saat dijalankan. Data contoh dibuat melalui
--- app/seed.py pada startup lokal dengan PINJAMPRODI_DEMO=1 dan tabel users kosong.
+-- api/app/seed.py pada startup lokal dengan PINJAMPRODI_DEMO=1 dan tabel users kosong.
 -- Tidak ada akun, token, atau data mahasiswa dalam berkas ini.
 PRAGMA foreign_keys = ON;
 BEGIN IMMEDIATE;

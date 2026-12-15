@@ -11,7 +11,7 @@ Tanggal 14 Desember 2026. Lingkungan: Python 3.12, FastAPI 0.162.0, SQLite, Flut
 | Dua sesi browser | Akun baru berhasil mendaftar, mengisi biodata, keluar dan masuk ulang langsung ke katalog. Mahasiswa memesan satu dari empat proyektor. Kode `PP-00001` muncul di akun mahasiswa dan loket TU. Serah terima oleh petugas mengubah status menjadi Dipinjam; setelah pengembalian, empat unit tersedia. Tidak ada kesalahan konsol pada pengujian akhir. |
 | Simulasi stok | Seluruh 168 hasil sesuai dengan perhitungan acuan alokasi dua unit; metode penjumlahan langsung cocok pada 159 kasus. |
 
-Data yang digunakan merupakan contoh lokal. [Hasil simulasi](hasil_simulasi.csv) dan [program simulasi](../backend/experiment.py) tersedia untuk pengujian ulang.
+Data yang digunakan merupakan contoh lokal. [Hasil simulasi](hasil_simulasi.csv) dan [program simulasi](../api/experiment.py) tersedia untuk pengujian ulang.
 
 ## Bukti tampilan
 
