@@ -31,7 +31,6 @@ class _ShellState extends State<ShellScreen> with WidgetsBindingObserver {
     try {
       await AppScope.of(context).refresh();
     } catch (_) {
-      // Keep existing content if a background refresh is interrupted.
     } finally {
       refreshing = false;
     }

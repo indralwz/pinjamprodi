@@ -104,7 +104,6 @@ class AppState extends ChangeNotifier {
     final result = Loan.fromJson(
       await api.request('POST', '/loans', data: input) as Json,
     );
-    // A confirmed reservation is valid even if a subsequent sync fails.
     if (user != null) {
       loans = [result, ...loans.where((loan) => loan.id != result.id)];
       notifyListeners();

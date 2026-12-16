@@ -1,10 +1,8 @@
-"""One-time migration: preserve identities, sessions, history and custom inventory."""
 import hashlib
 
 from .database import now, transaction
 from .seed import ITEMS
 
-# Fingerprints of the ten untouched v1 fixtures, excluding id and created_at.
 ORIGINAL = {
     'PRJ-001': 'f8bd8cd6013bda7926877135e1f92309ea5923e78298759605e94515c4e13d99',
     'AUD-001': '43cfe61ca06d3ba51efb457611f9f67f085550229c930161d2070bee3b9edcf8',
@@ -20,7 +18,6 @@ ORIGINAL = {
 
 
 def upgrade(db, schema):
-    # SQLite requires rebuilding the table to make users.nim nullable.
     db.execute('PRAGMA foreign_keys=OFF')
     try:
         with transaction(db):
@@ -50,7 +47,6 @@ def upgrade_examples(db):
             continue
         matched = True
         if code in catalog:
-            # Preserve quantities, durations and all foreign keys to the original item.
             db.execute('UPDATE items SET name=?,category=?,organization=?,description=?,location=?,color=? WHERE id=?',
                        (*(catalog[code][i] for i in (0, 2, 3, 4, 5, 9)), row['id']))
         elif not db.execute("SELECT 1 FROM loans WHERE item_id=? AND status IN ('pending','approved','borrowed')",

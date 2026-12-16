@@ -1,0 +1,74 @@
+{
+  "projector": {
+    "author": "TaurusEmerald",
+    "source": "https://commons.wikimedia.org/wiki/File:Epson_EX3280_Projector.jpg",
+    "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "cable": {
+    "author": "Jacob Jensen Holding",
+    "source": "https://commons.wikimedia.org/wiki/File:JO-JO_Cable_Reel.jpg",
+    "license": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "camera": {
+    "author": "Jürgen Matern",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_Alpha_ILCE-6300_APS-C-frame_camera_with_lens.jpeg",
+    "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "mic": {
+    "author": "wikidienst",
+    "source": "https://commons.wikimedia.org/wiki/File:Wireless_microphone.JPG",
+    "license": "CC BY-SA 3.0 DE — https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "laptop": {
+    "author": "NickW1129",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_T470.2.jpg",
+    "license": "CC0 — https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "speaker": {
+    "author": "Freekhou5",
+    "source": "https://commons.wikimedia.org/wiki/File:JBL_Flip_4.jpg",
+    "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "adapter": {
+    "author": "Khalid Bencherifa",
+    "source": "https://commons.wikimedia.org/wiki/File:USB-C_Hubb_5_portar.jpg",
+    "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "tripod": {
+    "author": "Ubcule",
+    "source": "https://commons.wikimedia.org/wiki/File:Centon_PV27_tripod_from_Jessops.jpg",
+    "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "hdmi": {
+    "author": "Hama GmbH & Co KG",
+    "source": "https://commons.wikimedia.org/wiki/File:HDMI-Kabel.jpg",
+    "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "router": {
+    "author": "Florian838",
+    "source": "https://commons.wikimedia.org/wiki/File:TP-Link_WR841ND_WiFi_router_transparent.png",
+    "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "pointer": {
+    "author": "Katie Chan",
+    "source": "https://commons.wikimedia.org/wiki/File:August_LP205R_Wireless_Presenter.jpg",
+    "license": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  },
+  "screen": {
+    "author": "Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano",
+    "source": "https://commons.wikimedia.org/wiki/File:Telo_da_proiezione_autoportante_-_Museo_scienza_tecnologia_Milano_09425.jpg",
+    "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized to 160 px maximum, converted to WebP, RGB."
+  }
+}

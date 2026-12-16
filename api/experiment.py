@@ -1,4 +1,3 @@
-"""Reproduce the three-day availability experiment using a disposable SQLite DB."""
 import csv
 import sqlite3
 from datetime import timedelta
@@ -17,7 +16,6 @@ def overlaps(left, right):
 
 
 def feasible(bookings):
-    """Try every assignment of the bookings to two named units."""
     for assignment in product(('A', 'B'), repeat=len(bookings)):
         if all(assignment[i] != assignment[j] or not overlaps(bookings[i], bookings[j])
                for i in range(len(bookings)) for j in range(i)):

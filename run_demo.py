@@ -1,4 +1,3 @@
-"""Run the included web client with the local FastAPI server."""
 import os
 import socket
 import subprocess
@@ -23,7 +22,6 @@ def main():
     if not (WEB / 'index.html').is_file():
         sys.exit('Hasil build web belum ada. Jalankan flutter build web di folder frontend sesuai README.')
     with socket.socket() as probe:
-        # A previous connection in TIME_WAIT does not mean a server is still running.
         probe.settimeout(1)
         if probe.connect_ex(('127.0.0.1', 8000)) == 0:
             sys.exit('Port 8000 sedang dipakai. Tutup server lokal sebelumnya dan coba lagi.')

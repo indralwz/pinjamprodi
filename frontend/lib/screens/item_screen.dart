@@ -94,7 +94,6 @@ class _ItemState extends State<ItemScreen> {
     if (busy || checking) return;
     final state = AppScope.of(context);
     setState(() => busy = true);
-    // Repeat the same intent safely after an interrupted response.
     final random = Random.secure();
     key ??= List.generate(
       16,

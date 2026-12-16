@@ -51,7 +51,6 @@ EXPIRED = 'Batas pengambilan di TU terlewat.'
 
 
 def expire_pickups(db):
-    # Do not write on normal reads. Check again under the write lock at day rollover.
     sql = "SELECT id,user_id FROM loans WHERE status IN ('approved','pending') AND end_date<?"
     day = str(today())
     if not db.execute(sql, (day,)).fetchone():
